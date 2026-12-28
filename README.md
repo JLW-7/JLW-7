@@ -25,7 +25,7 @@ I am open to collaboration or freelancing opportunities. Contact me through [my 
 Currently learning: **CAD Modeling and CFD simulation software**. 
 
 
-### Contact
+<!-- ### Contact
 <p>
   <a href="https://julyw.com/" target="_blank" title="Portfolio">
     <img src="https://cdn-icons-png.freepik.com/256/16240/16240302.png?ga=GA1.1.1298641484.1743507429&semt=ais_hybrid" width="35" alt="Portfolio"/>
@@ -42,7 +42,7 @@ Currently learning: **CAD Modeling and CFD simulation software**.
   <a href="https://www.facebook.com/profile.php?id=61572697954233" target="_blank" title="Facebook">
     <img src="https://img.icons8.com/ios-filled/50/1877F2/facebook-new.png" width="35" alt="Facebook"/>
   </a>
-</p>
+</p> -->
 
 
 
