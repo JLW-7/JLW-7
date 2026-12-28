@@ -47,8 +47,9 @@ Currently learning: **CAD Modeling and CFD simulation software**.
 
 
 ### GitHub Stats
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JLW-7&layout=donut&langs_count=6&card_width=300&hide_border=true) | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JLW-7&show_icons=true&count_private=true&hide_border=true&show=reviews) |  
-|---|---|
+
+| ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=JLW-7&layout=donut&langs_count=6&card_width=300&hide_border=true) | ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=JLW-7&show_icons=true&count_private=true&hide_border=true&show=reviews) |
+|:---:|:---:|
 
 ![Github Streak](https://github-readme-streak-stats.herokuapp.com/?user=JLW-7&card_width=875)
 
