@@ -7,6 +7,9 @@
   <b>Student developer and engineer</b>
 </p>
 
+> [!TIP]
+> More about me can be found in my website [julyw.com](https://julyw.com/).
+
 ### About Me
 👀 I'm July, a high school student from Shanghai currently studying at Deerfield Academy in Massachusetts. I started programming when I was 10 years old, building software-focused projects. I have, however, recently shifted my attention to more engineering and physics, with a focus on computational fluid dynamics and aerodynamics.
 
@@ -58,9 +61,6 @@ Currently learning: **CAD Modeling and CFD simulation software**.
 > I update the last active date below manually every day if I can.
 
 **Last Active**: Dec 26
-
-> [!TIP]
-> More about me can be found in my website [julyw.com](https://julyw.com/).
 
 ---
 
