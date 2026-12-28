@@ -1,4 +1,4 @@
-<h1 align="center">
+k<h1 align="center">
    July Wu
 </h1>
 
@@ -8,9 +8,9 @@
 </p>
 
 ### About Me
-👀 I was born in Shanghai and now study at Deerfield Academy in Massachusetts. I have been programming since 10 years old, and started off by building software-focused projects. I have, however, recently shifted my attention to more engineering and physics, with a focus on computational fluid dynamics and aerodynamics.
+👀 I'm a July, a high school student from Shanghai currently studying at Deerfield Academy in Massachusetts. I started programming when I was 10 years old, building software-focused projects. I have, however, recently shifted my attention to more engineering and physics, with a focus on computational fluid dynamics and aerodynamics.
 
-Aside from tech, I am a competitive swimming athlete representing Deerfield. I also love playing the guitar, listening to music, hiking, and playing with my dog. 
+Aside from tech, I am a competitive swimming athlete representing Deerfield. I also love my dog, Formula 1, playing the guitar, listening to music and hiking.
 
 I am open to collaboration or freelancing opportunities. Contact me through [my contact page](https://julyw.com/contact/) or email [july@julyw.com](mailto:july@julyw.com).
 
@@ -26,9 +26,8 @@ I am open to collaboration or freelancing opportunities. Contact me through [my 
 <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/arduino.svg" width="40" height="40" alt="Arduino Logo"> &nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/espressif" width="40" height="40" alt="ESP32 Logo">
 
-
-
 Currently learning: **CAD Modeling and CFD simulation software**. 
+
 
 ### Contact
 <p>
