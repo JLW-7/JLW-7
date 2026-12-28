@@ -1,4 +1,4 @@
-k<h1 align="center">
+<h1 align="center">
    July Wu
 </h1>
 
@@ -8,7 +8,7 @@ k<h1 align="center">
 </p>
 
 ### About Me
-👀 I'm a July, a high school student from Shanghai currently studying at Deerfield Academy in Massachusetts. I started programming when I was 10 years old, building software-focused projects. I have, however, recently shifted my attention to more engineering and physics, with a focus on computational fluid dynamics and aerodynamics.
+👀 I'm July, a high school student from Shanghai currently studying at Deerfield Academy in Massachusetts. I started programming when I was 10 years old, building software-focused projects. I have, however, recently shifted my attention to more engineering and physics, with a focus on computational fluid dynamics and aerodynamics.
 
 Aside from tech, I am a competitive swimming athlete representing Deerfield. I also love my dog, Formula 1, playing the guitar, listening to music and hiking.
 
