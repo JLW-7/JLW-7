@@ -60,7 +60,7 @@ Currently learning: **CAD Modeling and CFD simulation software**.
 > [!NOTE]
 > I update the last active date below manually every day if I can.
 
-**Last Active**: Dec 31
+**Last Active**: Jan 2
 
 ---
 
